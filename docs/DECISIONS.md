@@ -759,3 +759,16 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 
 **Consequences.** The resume PDFs in `public/resume/` still list SQL and show "GitHub · in development" for the Support Agent; Gustavo edits his source file and exports the site versions, and a file-swap part replaces them (ADR-032). The site already labels the Support Agent as a prototype (decision D3).
 
+
+
+## ADR-054 — Aoop role is current: "Starting" label dropped, "Now" says he works there
+
+**Date:** 2026-12-02
+
+**Context.** ADR-047 showed the Aoop role as "Starting Dec 2026" through the `upcoming` flag so the site would not claim work that had not begun, and told us to remove it on the start date. Gustavo's first day at Aoop was 02/12/2026 (his message of that day; the calendar invite "Primeiro Dia - Aoop" the same day), not 01/12/2026 as the ROADMAP and Notion had it.
+
+**Decision.** Remove `upcoming` from the Aoop role, so the period reads "Dec 2026 – Present" / "dez/2026 – Atual". The "Now" work line says he works at Aoop as a ServiceNow Technical Consultant - JR since December 2026, with no description of work done. The highlights stay as they are: the bootcamp app and the AI work as planned. The `upcoming` flag and the "Starting" label stay in the schema and dictionaries for a future role.
+
+**Alternatives considered.** Waiting for the new resume export before changing the site (rejected: the site is live and the label would be wrong for a week); adding what he did on day 1 to the highlights (rejected: nothing to claim yet, and SOURCES.md forbids work not done).
+
+**Consequences.** The resume PDFs in `public/resume/` still show "Starting Dec 2026" / "início dez/2026" until Gustavo edits his source file and exports the site versions (ADR-032); a file-swap part then replaces them. The Aoop highlights are reviewed with him once he has done real work there.

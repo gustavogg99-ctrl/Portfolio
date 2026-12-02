@@ -2,6 +2,19 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 48 — Aoop role is current: "Starting" label dropped, "Now" updated · 2026-12-02
+
+ADR-054. Notion tasks PORTFOLIO-38 and GHREADME-09 (profile README, separate repository).
+
+**Changed**
+- `src/content/experience.ts`: `upcoming` removed from the Aoop role; the period now reads "Dec 2026 – Present". Header comment says first day 02/12/2026.
+- `src/content/now.ts`: work line says he works at Aoop as a ServiceNow Technical Consultant - JR since December 2026; `updated` is `2026-12`.
+- SOURCES.md, ROADMAP, ADR-054.
+
+**Not done here**
+- The resume PDFs (EN/PT) still say "Starting Dec 2026" / "início dez/2026". They change only with Gustavo's new export of his source file (file swap, ADR-032).
+- The Aoop highlights are unchanged: nothing done there is claimed yet.
+
 ## Part 47 — Resume PDFs without SQL and with "prototype" for the Support Agent · 2026-11-26
 
 A file swap under ADR-032, closing the PDF side of ADR-053. No new decision, so no ADR. Notion task PORTFOLIO-43.
