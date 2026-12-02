@@ -9,16 +9,16 @@ import type { Now } from "./schema";
  * Only real, current facts (Gustavo, 09/11/2026). Update `updated` on every edit.
  */
 export const now = {
-  updated: "2026-11",
+  updated: "2026-12",
   items: [
     {
       id: "work",
       kind: "work",
       visible: true,
-      // Hired on 16/11/2026 (Gustavo; ADR-047). Change again on 01/12/2026, when the job starts.
+      // Hired on 16/11/2026 (Gustavo; ADR-047); first day 02/12/2026 (ADR-054).
       text: {
-        en: "Hired by Aoop (an NTT DATA company) as a ServiceNow Technical Consultant - JR. I start in December 2026.",
-        pt: "Contratado pela Aoop (empresa do grupo NTT DATA) como ServiceNow Technical Consultant - JR. Começo em dezembro de 2026.",
+        en: "Working at Aoop (an NTT DATA company) as a ServiceNow Technical Consultant - JR, since December 2026.",
+        pt: "Trabalhando na Aoop (empresa do grupo NTT DATA) como ServiceNow Technical Consultant - JR, desde dezembro de 2026.",
       },
     },
     {
