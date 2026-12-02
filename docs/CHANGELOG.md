@@ -2,6 +2,20 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 52 — Next.js 16.4.6: local build no longer stops on the security check · 2026-12-02
+
+ADR-057. Notion task PORTFOLIO-44.
+
+**Changed**
+- `package.json` / `package-lock.json`: `next` and `eslint-config-next` 16.4.3 → 16.4.6 (exact). `npm audit fix` (no `--force`) updated dev-only transitive packages inside their ranges (`cross-spawn`, `minimatch` under the ESLint toolchain).
+- ROADMAP, ADR-057.
+
+**Why**
+- Local `npm run build` stopped with `SecurityFatalError`: Next.js 16.0.0 to 16.4.4 is covered by 7 moderate advisories (`npm audit`), several about `use cache` and Cache Components, which this site uses. CI and Vercel passed because the check runs only locally. A second run continued, so it was a nag, not a broken build.
+
+**Verified**
+- `npm audit`: 0 vulnerabilities (was 1 moderate in production and 1 critical + 6 moderate in dev). `npm run check` (87 tests). `npm run build` from a clean `.next` passes on the first run. Playwright on home (EN/PT), both case pages and privacy, desktop 1440×900 and mobile 390×844, dark and light: all 200, theme applied, no horizontal scroll; the only console errors are the Vercel Analytics script, which exists only on Vercel.
+
 ## Part 51 — Next case study link and trademark line in the footer · 2026-12-02
 
 ADR-056. Notion task PORTFOLIO-45 (re-evaluation of Gustavo Setubal's updated portfolio).

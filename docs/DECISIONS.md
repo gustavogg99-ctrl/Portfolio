@@ -795,3 +795,15 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 
 **Consequences.** Two case pages link to each other in a loop; a third case joins the loop with no code change. Nothing is copied from the other site: only the idea of a next link and of a trademark note.
 
+## ADR-057 — Next.js patch update to 16.4.6, not the 16.5 minor
+
+**Date:** 2026-12-02
+
+**Context.** Since late November the local `npm run build` stopped with a Next.js `SecurityFatalError` (Notion PORTFOLIO-44); CI and Vercel passed. `npm audit` lists 7 moderate advisories for `next` 16.0.0 to 16.4.4, several about `use cache` and Cache Components, which this site uses (ADR-020, ADR-022). The fixes exist in 16.4.5, 16.4.6 and 16.5.0.
+
+**Decision.** Pin `next` and `eslint-config-next` to 16.4.6, the newest patch of the line already in use, and run `npm audit fix` without `--force` for the dev-only advisories. The build output suggested running an automated upgrade command; it was not used: a normal `npm install` of a pinned version is smaller and reviewable.
+
+**Alternatives considered.** 16.5.0 (rejected for now: a minor update can change APIs and conventions, AGENTS.md warns this Next.js differs from what agents know, and the security fix does not need it); ignoring the check because CI passes (rejected: the advisories touch features this site uses, and the production site runs on the same version).
+
+**Consequences.** `npm audit` is clean. Moving to 16.5 is a separate part with its own docs reading and checks, done only when there is a reason. Re-run `npm audit` when the local build shows the check again.
+
