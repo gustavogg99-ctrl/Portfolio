@@ -132,11 +132,19 @@ describe("code snippets (sanitized excerpts from private repos)", () => {
     ]);
     // Only these three numbers per job (no check results, triage items or comment prefixes).
     for (const j of d.jobs) expect(Object.keys(j).sort()).toEqual(["changes", "comments", "label", "versions"]);
-    const shown = JSON.stringify(d).toLowerCase();
-    // Client acceptance, never the university's approval; nothing about checks, triage or prefixes.
+    // The jobs and the method say "accepted by the client", never the university's approval; nothing about checks, triage or prefixes.
+    const { outcome, ...rest } = d;
+    const shown = JSON.stringify(rest).toLowerCase();
     expect(shown).not.toMatch(/approved|aprovad(o|a)s?\b|block|bloque|triage|triagem|prefix|\[regra\]/);
     expect(shown).toMatch(/accepted/);
     expect(shown).toMatch(/aceito/);
+    // The theses' approval is a separate, anonymous line (ADR-058): grade 10 each, nothing identifying, no claim about the pipeline.
+    const out = JSON.stringify(outcome).toLowerCase();
+    expect(out).toMatch(/approved/);
+    expect(out).toMatch(/aprovadas/);
+    expect(out).toMatch(/\b10\b/);
+    expect(out).toMatch(/do not measure the pipeline/);
+    expect(out).not.toMatch(/block|bloque|triage|triagem|prefix|hours|horas|faster|mais rápid/);
   });
 
   it("publishes the timed test as n=1 on a fictional document, with its limitations and no hours-saved claim (ADR-037)", () => {

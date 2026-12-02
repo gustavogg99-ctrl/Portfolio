@@ -807,3 +807,15 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 
 **Consequences.** `npm audit` is clean. Moving to 16.5 is a separate part with its own docs reading and checks, done only when there is a reason. Re-run `npm audit` when the local build shows the check again.
 
+## ADR-058 — Autoria em Forma: the clients' theses were approved, one anonymous line on the card and the case page
+
+**Date:** 2026-12-02
+
+**Context.** ADR-035 published the numbers of the 2 real jobs as "accepted by the client" and kept the university's approval out, because it had not happened. On 02/12/2026 Gustavo told us both theses were approved by their university boards, each with a 10, and asked for a mention on the card. This is his report; there is no document on the site that a visitor can check, and the line must not suggest the grade came from the pipeline.
+
+**Decision.** New optional `deliveries.outcome`, shown above the method note on the card and the case page: both theses were later approved by their university boards, each with a grade of 10, "the grades are for the clients' own work; they do not measure the pipeline". No institution, course, board, date or client. The jobs keep "accepted by the client"; the method note now points to this line as the separate step. The test pins the line and keeps "approved" out of the jobs and the method.
+
+**Alternatives considered.** Putting the grade in the highlights or calling it a result of the pipeline (rejected: no evidence a visitor can check, and the grade is for the clients' work); leaving out the grade (not done: Gustavo gave both facts and asked for the mention; the disclaimer covers the risk); a number in the hero (rejected: ADR-007).
+
+**Consequences.** Self-reported fact, kept anonymous and caveated. If a client or university objects, remove the field: nothing else depends on it.
+

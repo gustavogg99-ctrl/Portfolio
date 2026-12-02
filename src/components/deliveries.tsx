@@ -42,6 +42,7 @@ export function Deliveries({
           </li>
         ))}
       </ul>
+      {deliveries.outcome && <p className="text-sm">{l(deliveries.outcome, locale)}</p>}
       <p className="text-xs text-muted">{l(deliveries.method, locale)}</p>
     </div>
   );
