@@ -2,6 +2,21 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 51 — Next case study link and trademark line in the footer · 2026-12-02
+
+ADR-056. Notion task PORTFOLIO-45 (re-evaluation of Gustavo Setubal's updated portfolio).
+
+**Changed**
+- `src/app/[lang]/projects/[slug]/page.tsx`: each case page ends with "Next case study" / "Próximo estudo de caso", linking the next case in content order (wraps around; not rendered when only one case exists), with its name and summary.
+- `src/components/site-shell.tsx` and dictionaries: footer line saying tool logos belong to their owners and only name the tools Gustavo uses (the credit was only in `docs/ICONS.md`, ADR-050).
+- ARCHITECTURE, ROADMAP, ADR-056.
+
+**Not changed**
+- Content facts, header, home page.
+
+**Verified**
+- `npm run check` (87 tests), `npm run build` (second run; the first stops on the Next.js online security check, PORTFOLIO-44). Playwright on both case pages, desktop 1440×900 and mobile 390×844, dark and light: links point to the other case in the same language; footer line in EN and PT.
+
 ## Handoff after Part 50 (docs only) · 2026-12-02
 
 ROADMAP only: "Next" now starts with the re-evaluation of Gustavo Setubal's updated portfolio (Notion PORTFOLIO-45, "no change" is a valid outcome), then PORTFOLIO-44 (Next.js build check). Part 50's PR number filled in (#65), Notion code list corrected (next free code PORTFOLIO-46), new-chat prompt updated. Site unchanged.

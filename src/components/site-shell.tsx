@@ -80,6 +80,7 @@ export function SiteShell({
             {dict.privacy.nav}
           </a>
         </p>
+        <p className="mt-2 text-xs">{dict.footer.trademarks}</p>
       </footer>
     </>
   );

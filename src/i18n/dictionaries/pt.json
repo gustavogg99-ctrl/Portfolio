@@ -88,6 +88,7 @@
     "languages": "Idiomas",
     "readCase": "Ler o estudo de caso",
     "backToProjects": "Todos os projetos",
+    "nextCase": "Próximo estudo de caso",
     "problem": "Problema",
     "built": "O que construí",
     "architecture": "Arquitetura",
@@ -134,7 +135,8 @@
   },
   "footer": {
     "madeBy": "Feito por Gustavo Rodrigues com Next.js e apoio do Claude.",
-    "source": "Código-fonte"
+    "source": "Código-fonte",
+    "trademarks": "Os logos de ferramentas pertencem aos seus donos e só identificam as ferramentas que uso."
   },
   "status": {
     "live": "No ar",

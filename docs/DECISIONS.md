@@ -785,3 +785,13 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 
 **Consequences.** LinkedIn title and the profile README follow the same wording (Notion LINKEDIN-04 and LINKEDIN-24). The card texts about the Support Agent still say what the repository proves; nothing about projects changes.
 
+## ADR-056 — Re-evaluation of Gustavo Setubal's updated portfolio: two small changes, the rest rejected
+
+**Date:** 2026-12-02
+
+**Context.** Gustavo asked whether anything on this site should change after Setubal updated the portfolio first analysed on 16/11/2026 (Parts 30 to 34). "Nothing to change" was a valid outcome (Notion PORTFOLIO-45). The 16/11 version could not be seen (web archive blocked), so "new" means anything outside the four improvements already handled.
+
+**Decision.** Two changes, no new fact: (1) each case page ends with a link to the next case study, so a reader who finishes one case reaches the other without going back to the home; (2) the footer says tool logos belong to their owners (the visible counterpart of `docs/ICONS.md`, ADR-050). Rejected: impact numbers a visitor can't check (ADR-007, ADR-024); visitor-intent shortcuts and WhatsApp buttons (Gustavo sells no service; no phone, SOURCES.md); a step counter and bottom bar (the sticky nav already shows the section, ADR-012); an overlay "go to" menu (ADR-045); a rotating tools carousel (ADR-013, ADR-001); sections per employer with projects inside (ADR-001); CEFR language levels (no exam backs them). Already on the site: a result/role/company box on each case (quick read, ADR-044). Needs material that does not exist yet: a short demo video per project; the Support Agent demo (AGENT-V2-08) goes on its case page when it is recorded.
+
+**Consequences.** Two case pages link to each other in a loop; a third case joins the loop with no code change. Nothing is copied from the other site: only the idea of a next link and of a trademark note.
+
