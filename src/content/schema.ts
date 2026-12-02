@@ -196,6 +196,8 @@ export const Project = z.object({
           }),
         )
         .min(1),
+      /** What happened to the clients' theses afterwards, reported by Gustavo (ADR-058). Never identifying. */
+      outcome: Localized.optional(),
       /** How the numbers were counted, and what they are not. */
       method: Localized,
     })

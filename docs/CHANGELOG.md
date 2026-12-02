@@ -2,6 +2,17 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 53 — Autoria em Forma: theses approved, one anonymous line · 2026-12-02
+
+ADR-058. Notion task PORTFOLIO-46.
+
+**Changed**
+- `deliveries.outcome` (optional field, `schema.ts`) with the line "both theses were later approved by their university boards, each with a grade of 10; the grades do not measure the pipeline", EN and PT, shown above the method note on the card and the case page (`deliveries.tsx`). The method note points to it as the separate step.
+- `tests/content.test.ts`: pins the line; "approved" stays out of the jobs and the method.
+- SOURCES, ROADMAP, ARCHITECTURE, ADR-058.
+
+**Why.** Gustavo reported on 02/12/2026 that both theses were approved with a 10 and asked for the mention (ROADMAP item 0). No institution, course, board or date.
+
 ## Handoff after Part 52 (docs only) · 2026-12-02
 
 ROADMAP only: "Next" now starts with asking Gustavo whether the Autoria em Forma theses were approved (from "Later"); context updated after Parts 51 and 52 (ADR-056, ADR-057); working pattern recorded (numbered steps in the Notion task, periodic chat switches); new-chat prompt updated. Site unchanged.

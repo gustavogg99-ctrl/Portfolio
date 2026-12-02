@@ -57,7 +57,7 @@ src/
     site-shell.tsx     ← header + profile card column + footer, shared by all pages
     projects.tsx       ← featured card, project cards (native <details>), status/stack/links (repository, optional "Evaluation results" link, ADR-036)
     architecture-diagram.tsx ← ordered flow of boxes rendered from content (no image)
-    deliveries.tsx     ← counts from real delivered jobs + method note (card and case page, ADR-035); `headingLevel` 4 on the card, 3 on the case page
+    deliveries.tsx     ← counts from real delivered jobs + optional outcome line (theses approved, ADR-058) + method note (card and case page, ADR-035); `headingLevel` 4 on the card, 3 on the case page
     quick-read.tsx     ← quick read (problem, my role, evidence + source) and the case preview: a recorded evaluation result or an illustrative before/after (case page only, ADR-044)
     timed-test.tsx     ← the by-hand × pipeline timed test: table, what went wrong, method, limitations (case page only, ADR-037)
     code-block.tsx     ← code excerpt (+ optional translation) + explanation + fidelity note

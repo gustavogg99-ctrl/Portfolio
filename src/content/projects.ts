@@ -57,9 +57,14 @@ export const projects = [
           comments: 31,
         },
       ],
+      // Reported by Gustavo on 02/12/2026 (ADR-058). No institution, course, board or date; nothing says the grade came from the pipeline.
+      outcome: {
+        en: "Both theses were later approved by their university boards, each with a grade of 10. The grades are for the clients' own work; they do not measure the pipeline.",
+        pt: "As duas teses foram depois aprovadas pelas bancas das respectivas faculdades, cada uma com nota 10. A nota é do trabalho dos clientes; ela não mede o pipeline.",
+      },
       method: {
-        en: "Anonymous counts, authorized by both clients. \"Accepted\" means accepted by the client, not approval by the university, which is a separate step. Tracked changes are counted per revision (an adjacent deletion and insertion by the same author count as 1; paragraph marks excluded), by a script over the XML of the delivered marked .docx files (10/11/2026).",
-        pt: "Contagens anônimas, autorizadas pelos dois clientes. \"Aceito\" quer dizer aceito pelo cliente, e não a aprovação pela faculdade, que é uma etapa à parte. As alterações rastreadas são contadas por revisão (exclusão e inserção adjacentes do mesmo autor valem 1; marcas de parágrafo fora), por um script sobre o XML dos .docx marcados entregues (10/11/2026).",
+        en: "Anonymous counts, authorized by both clients. \"Accepted\" means accepted by the client, not the university's approval, which is a separate step (the line above). Tracked changes are counted per revision (an adjacent deletion and insertion by the same author count as 1; paragraph marks excluded), by a script over the XML of the delivered marked .docx files (10/11/2026).",
+        pt: "Contagens anônimas, autorizadas pelos dois clientes. \"Aceito\" quer dizer aceito pelo cliente, e não a aprovação pela faculdade, que é uma etapa à parte (a linha acima). As alterações rastreadas são contadas por revisão (exclusão e inserção adjacentes do mesmo autor valem 1; marcas de parágrafo fora), por um script sobre o XML dos .docx marcados entregues (10/11/2026).",
       },
     },
     // Controlled timing test on ONE fictional document (SOURCES.md, ADR-037). Case page only. No client, course or institution is named.
