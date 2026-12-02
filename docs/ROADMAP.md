@@ -103,11 +103,11 @@ Count the parts finished in the current chat. When the **3rd** one is merged (or
 | 50 | Hero title and meta description leave "AI Builder" and follow the resume header (ADR-055, Notion `LINKEDIN-24`) | #65 |
 | 51 | Re-evaluation of Setubal's updated portfolio: "Next case study" link on case pages, trademark line in the footer, the rest rejected (ADR-056, Notion `PORTFOLIO-45`) | #67 |
 | 52 | Next.js 16.4.6 and `npm audit fix`: local build no longer stops on the security check, 0 vulnerabilities (ADR-057, Notion `PORTFOLIO-44`) | #68 |
-| 53 | Autoria em Forma: both theses approved by their university boards, each with a 10, as one anonymous line above the method note on the card and the case page; self-reported, with "do not measure the pipeline" (ADR-058, Notion `PORTFOLIO-46`) | this PR |
+| 53 | Autoria em Forma: both theses approved by their university boards, each with a 10, as one anonymous line above the method note on the card and the case page; self-reported, with "do not measure the pipeline" (ADR-058, Notion `PORTFOLIO-46`) | #70 |
 
 ## Next (in order)
 
-The site is **live and shared** (link in the resume, LinkedIn and GitHub). Everything up to Part 52 is merged; Part 53 (Autoria theses line) is in review. **A new chat starts at 0 after this handoff (02/12/2026, after Part 52).** It confirms it read the docs, summarizes the state and asks Gustavo about item 0 below.
+The site is **live and shared** (link in the resume, LinkedIn and GitHub). Everything up to Part 53 is merged. **A new chat starts at 0 after this handoff (02/12/2026, after Part 52).** It confirms it read the docs, summarizes the state and asks Gustavo about item 0 below.
 
 Context the new chat needs (02/12/2026):
 - Gustavo started at **Aoop (NTT DATA) on 02/12/2026** as "ServiceNow Technical Consultant - JR" (ADR-051, ADR-054). Never call the role an "AI track".
