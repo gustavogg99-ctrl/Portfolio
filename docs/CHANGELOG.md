@@ -2,6 +2,18 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 50 — Title and meta description leave "AI Builder" · 2026-12-02
+
+ADR-055. Notion task LINKEDIN-24 (same wording on LinkedIn and in the profile README, separate work).
+
+**Changed**
+- `src/content/profile.ts`: title is "ServiceNow · Applied AI · AI Governance" / "ServiceNow · IA aplicada · Governança de IA".
+- `src/i18n/dictionaries/en.json` and `pt.json`: meta description says he is a ServiceNow technical consultant working on applied AI and AI governance.
+- SOURCES.md, ROADMAP, ADR-055.
+
+**Not changed**
+- Subtitle, headline, projects, resume PDFs.
+
 ## Part 49 — Resume PDFs with "Dec 2026 – Present" · 2026-12-02
 
 A file swap under ADR-032, closing the PDF side of ADR-054. No new decision, so no ADR. Notion task PORTFOLIO-38.

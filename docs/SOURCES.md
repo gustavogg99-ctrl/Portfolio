@@ -53,3 +53,4 @@ The specific terms the site must never contain (names, organizations, numbers, i
 - Tone: first person, direct, evidence over adjectives (links, tests, docs).
 
 Many of these are enforced automatically by `tests/content.test.ts` (claims guard).
+- **Hero title (02/12/2026, Part 50, ADR-055):** "ServiceNow · Applied AI · AI Governance". "ServiceNow" is backed by the Aoop contract (Experience entry); "Applied AI" and "AI Security & Governance" are the resume header and the projects; "AI Builder" was the iFood track name and is no longer used as a title.

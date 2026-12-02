@@ -772,3 +772,16 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 **Alternatives considered.** Waiting for the new resume export before changing the site (rejected: the site is live and the label would be wrong for a week); adding what he did on day 1 to the highlights (rejected: nothing to claim yet, and SOURCES.md forbids work not done).
 
 **Consequences.** The resume PDFs in `public/resume/` still show "Starting Dec 2026" / "início dez/2026" until Gustavo edits his source file and exports the site versions (ADR-032); a file-swap part then replaces them. The Aoop highlights are reviewed with him once he has done real work there.
+
+## ADR-055 — Title leaves "AI Builder": the site follows the resume header
+
+**Date:** 2026-12-02
+
+**Context.** The hero title and the meta description said "AI Builder · AI Governance" / "AI builder e governança de IA". "AI Builder" is the name of the iFood GenAI track, chosen for that application (ADR-047 era). On 30/11/2026 iFood ended the process, and on 02/12/2026 Gustavo dissolved the iFood project in Notion and asked for the profile to stop being aimed only at it. The resume header already reads "Applied AI | Automation | ServiceNow | AI Security and Governance".
+
+**Decision.** The hero title becomes "ServiceNow · Applied AI · AI Governance" / "ServiceNow · IA aplicada · Governança de IA", and the meta description says he is a ServiceNow technical consultant working on applied AI and AI governance. Only terms the resume header and SOURCES.md already back are used. The subtitle (Applied AI · Automation · AI Security & Governance) is unchanged. The choice between tracks (AI Builder, Microsoft/Purview, hybrid) stays open (Notion CARREIRA-IA-03).
+
+**Alternatives considered.** Keeping "AI Builder" because the site still has AI-building projects (rejected: it is the label of a program he did not enter, and it says less than the resume header); copying the resume header word for word into the title (rejected: it would repeat the subtitle right under it).
+
+**Consequences.** LinkedIn title and the profile README follow the same wording (Notion LINKEDIN-04 and LINKEDIN-24). The card texts about the Support Agent still say what the repository proves; nothing about projects changes.
+
