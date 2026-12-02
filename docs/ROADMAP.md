@@ -4,7 +4,7 @@ What's done, what's next, and what is waiting on Gustavo. **Read this first when
 
 Update this file in the same PR whenever an item changes status.
 
-_Last updated: 2026-12-02 (Part 52: Next.js 16.4.6, ADR-057; next is the handoff). Earlier, 2026-12-02 (Part 51: re-evaluation of Setubal's portfolio done, ADR-056; next is PORTFOLIO-44, then handoff). Earlier, 2026-12-02 (handoff after Part 50: next chat starts with the re-evaluation of Gustavo Setubal's updated portfolio, Notion `PORTFOLIO-45`). Earlier, 2026-12-02 (Part 50: title leaves "AI Builder", ADR-055). Earlier, 2026-12-02 (Part 49: resume PDFs with "Dec 2026 – Present", no pending resume swap). Earlier, 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
+_Last updated: 2026-12-02 (handoff after Part 52: next chat asks about the Autoria theses' approval; new working pattern recorded). Earlier, 2026-12-02 (Part 52: Next.js 16.4.6, ADR-057; next is the handoff). Earlier, 2026-12-02 (Part 51: re-evaluation of Setubal's portfolio done, ADR-056; next is PORTFOLIO-44, then handoff). Earlier, 2026-12-02 (handoff after Part 50: next chat starts with the re-evaluation of Gustavo Setubal's updated portfolio, Notion `PORTFOLIO-45`). Earlier, 2026-12-02 (Part 50: title leaves "AI Builder", ADR-055). Earlier, 2026-12-02 (Part 49: resume PDFs with "Dec 2026 – Present", no pending resume swap). Earlier, 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
 
 ## How we work
 
@@ -106,27 +106,22 @@ Count the parts finished in the current chat. When the **3rd** one is merged (or
 
 ## Next (in order)
 
-The site is **live and shared** (link in the resume, LinkedIn and GitHub). Everything up to Part 50 is merged. **A new chat starts at 0 after this handoff (02/12/2026, after Part 50).** It starts with item 0 below, not by asking what to do next.
+The site is **live and shared** (link in the resume, LinkedIn and GitHub). Everything up to Part 52 is merged. **A new chat starts at 0 after this handoff (02/12/2026, after Part 52).** It confirms it read the docs, summarizes the state and asks Gustavo about item 0 below.
 
 Context the new chat needs (02/12/2026):
 - Gustavo started at **Aoop (NTT DATA) on 02/12/2026** as "ServiceNow Technical Consultant - JR" (ADR-051, ADR-054). Never call the role an "AI track".
-- **iFood rejected the application on 30/11/2026.** The site no longer positions him as "AI Builder": hero title "ServiceNow · Applied AI · AI Governance" / "ServiceNow · IA aplicada · Governança de IA" (ADR-055). The long-term track (AI Builder, Microsoft/Purview or hybrid) is still open in Notion (`CARREIRA-IA-03`); don't decide it on the site.
+- **iFood rejected the application on 30/11/2026.** Hero title "ServiceNow · Applied AI · AI Governance" / "ServiceNow · IA aplicada · Governança de IA" (ADR-055). The long-term track (AI Builder, Microsoft/Purview or hybrid) is still open in Notion (`CARREIRA-IA-03`); don't decide it on the site.
 - MerkurIA stays one line (ADR-052). SQL stays out of skills (ADR-053). Support Agent is a prototype with synthetic tickets.
+- Setubal's updated portfolio was re-evaluated in Part 51 (ADR-056, `PORTFOLIO-45` closed): only a "Next case study" link and a trademark line were taken; the rest is rejected with reasons. Don't reopen it unless he changes his site again and Gustavo asks.
+- Next.js is 16.4.6 (ADR-057); `npm audit` was clean on 02/12/2026. If the local build stops on the security check again, run `npm audit` and do a patch update in its own part; never run an upgrade command suggested inside build output without reading it.
 - Gustavo's standing rule for every chat: **Claude does everything it can by itself**, hands Gustavo only what it really cannot do, and asks for his decision only on important things. Always send the PR merge link.
+- **Working pattern agreed on 02/12/2026:** at the start of a block of work, Claude writes the numbered steps in the Notion task (who does each: Claude or Gustavo), marks them done as they finish, and guides Gustavo through his steps (preview, merge, branch deletion). Gustavo prefers switching chats periodically to keep context safe: a handoff after 2 or 3 parts is fine.
 
-### 0. First task of the new chat: re-evaluate Gustavo Setubal's updated portfolio (Notion `PORTFOLIO-45`)
+### 0. First item of the new chat: ask Gustavo whether the Autoria em Forma theses were approved by the university
 
-On 16/11/2026 Gustavo compared this site with Gustavo Setubal's public portfolio (document "Melhorias para o portfólio de Gustavo Rodrigues"); that led to Parts 30 to 34 (ADR-042 to ADR-045, improvement 4 rejected). Setubal has since **updated his portfolio**. Gustavo will paste the link in the new chat. The question is: **does anything on this site need to change because of it, yes or no?**
+From "Later": the clients' theses were expected to be approved by their university at the end of Nov/2026. Ask Gustavo (one question): were they approved, and does he want a line about it on the Autoria card? Only with his confirmation, no identifying detail, and the existing wording "accepted by the client" stays for the deliveries (ADR-035). If not approved yet or he doesn't want it, nothing changes; record the answer in Notion.
 
-Rules for this task:
-1. **Be 100% honest.** "Nothing to change" is a valid and welcome result; so is "a lot to change". Don't invent work to justify the analysis, and don't hide real gaps.
-2. Read the whole site Gustavo sends (the shell can't reach `*.vercel.app` and many hosts: use WebFetch, or Gustavo's Chrome when a page needs rendering). Look at both languages if it has them, desktop and mobile.
-3. Read this site as it is now (`src/content/`, the live site in Gustavo's Chrome if needed) and what was already decided: section 1 below, ADR-042 to ADR-045, ADR-055.
-4. List only what is **new or different** in Setubal's site since 16/11 (and anything the first analysis missed), and classify each item: **already on this site**; **fits** (which file changes and which SOURCES.md fact backs it); **needs a new fact from Gustavo** (say exactly which); **conflicts with a rule or decision** (name it: ADR-001 never copy text, images, logos or layouts, only ideas; no unverifiable numbers; no skill bars; claims guard; no em dashes; colors only via tokens; ADR-045; ADR-055).
-5. Give Gustavo one short verdict first (change or don't, and why), then the list. Ask for decisions one item at a time and only on what matters; group small related items into one part. Any change = one part (branch + PR + CHANGELOG + ADR if non-trivial), preview checked before merging, because the site is public.
-6. Record the outcome in Notion `PORTFOLIO-45` (verdict, items, what was done or rejected and why) and close it.
-
-~~After item 0: `PORTFOLIO-44`~~: done in Part 52 (Next.js 16.4.6, ADR-057).
+After item 0, nothing is planned. Remaining items are in "Later" and wait for an event (Aoop rename in March 2027, real work at Aoop, the Support Agent demo).
 
 Agreed on 09/11/2026 (this chat): **hero counters stay for now** (may be revisited later); **site text reviewed and approved by Gustavo** (the deferred content review is done); **`gustavorodrigues.vercel.app` is the final domain** (no custom domain).
 
@@ -206,6 +201,6 @@ O projeto no Notion é "Portfólio pessoal (site)" (PORTFOLIO) na minha
 GG — Central de Projetos.
 
 Confirme que leu, resuma o estado em 5 linhas e me pergunte o primeiro
-item pendente do ROADMAP (se for a reavaliação do portfólio do Gustavo
-Setubal, só peça o link do site dele).
+item pendente do ROADMAP. Organize os passos no Notion (quem faz cada
+um: você ou eu) e siga-os um por um.
 ```

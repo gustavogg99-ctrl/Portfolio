@@ -2,6 +2,10 @@
 
 What changed in each part of the build. Newest first.
 
+## Handoff after Part 52 (docs only) · 2026-12-02
+
+ROADMAP only: "Next" now starts with asking Gustavo whether the Autoria em Forma theses were approved (from "Later"); context updated after Parts 51 and 52 (ADR-056, ADR-057); working pattern recorded (numbered steps in the Notion task, periodic chat switches); new-chat prompt updated. Site unchanged.
+
 ## Part 52 — Next.js 16.4.6: local build no longer stops on the security check · 2026-12-02
 
 ADR-057. Notion task PORTFOLIO-44.
