@@ -2,6 +2,17 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 49 — Resume PDFs with "Dec 2026 – Present" · 2026-12-02
+
+A file swap under ADR-032, closing the PDF side of ADR-054. No new decision, so no ADR. Notion task PORTFOLIO-38.
+
+**Changed**
+- `public/resume/Gustavo_Rodrigues_Resume.pdf` and `Gustavo_Rodrigues_Curriculo.pdf` replaced by Gustavo's export of 02/12/2026 (site versions, no phone number). One text change in each: the Aoop period "Starting Dec 2026" / "início dez/2026" is now "Dec 2026 – Present" / "dez/2026 – Atual".
+- SOURCES.md, ROADMAP.
+
+**Verified**
+- Text extracted and compared with the Part 47 PDFs: only that line differs in each file. One A4 page each, no phone number in either file. The versions with a phone number that Gustavo also sent were not used.
+
 ## Part 48 — Aoop role is current: "Starting" label dropped, "Now" updated · 2026-12-02
 
 ADR-054. Notion tasks PORTFOLIO-38 and GHREADME-09 (profile README, separate repository).

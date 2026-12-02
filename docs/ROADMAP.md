@@ -4,7 +4,7 @@ What's done, what's next, and what is waiting on Gustavo. **Read this first when
 
 Update this file in the same PR whenever an item changes status.
 
-_Last updated: 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Nothing is pending until 01/12/2026 (Aoop start date, see Later). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
+_Last updated: 2026-12-02 (Part 49: resume PDFs with "Dec 2026 – Present", no pending resume swap). Earlier, 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Nothing is pending until 01/12/2026 (Aoop start date, see Later). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
 
 ## How we work
 
@@ -98,11 +98,12 @@ Count the parts finished in the current chat. When the **3rd** one is merged (or
 | 45 | Resume PDFs (EN/PT) from Gustavo's 25/11/2026 export with the approved MerkurIA line; Aoop title now in his source file (Notion `PORTFOLIO-42`) | #60 |
 | 46 | SQL out of the skills list; blog English link `/category/en/` (ADR-053, Notion `PORTFOLIO-43`) | #61 |
 | 47 | Resume PDFs (EN/PT) from Gustavo's 26/11/2026 export: no SQL, Support Agent labelled prototype | #62 |
-| 48 | Aoop role current (first day 02/12/2026): `upcoming` removed, "Now" line says he works there (ADR-054, Notion `PORTFOLIO-38`) | (this PR) |
+| 48 | Aoop role current (first day 02/12/2026): `upcoming` removed, "Now" line says he works there (ADR-054, Notion `PORTFOLIO-38`) | #63 |
+| 49 | Resume PDFs (EN/PT) from Gustavo's 02/12/2026 export: Aoop period "Dec 2026 – Present" (file swap, ADR-032) | (this PR) |
 
 ## Next (in order)
 
-The site is **live and shared** since the iFood application (16/11/2026). Post-launch review (Parts 9–11), the pre-sharing review (Parts 12–18) and the plan from Gustavo's analysis (Parts 30 to 35) are done. **Pending: the resume PDFs still say "Starting Dec 2026" until Gustavo exports new ones from his source file (file swap, ADR-032).** A new chat starts at 0 after this handoff (16/11/2026, after Parts 33 to 35). Start the new chat by asking Gustavo what he wants next; candidates are under "Optional" and "Later".
+The site is **live and shared** since the iFood application (16/11/2026). Post-launch review (Parts 9–11), the pre-sharing review (Parts 12–18) and the plan from Gustavo's analysis (Parts 30 to 35) are done. Resume PDFs say "Dec 2026 – Present" since Part 49 (nothing pending there). A new chat starts at 0 after this handoff (16/11/2026, after Parts 33 to 35). Start the new chat by asking Gustavo what he wants next; candidates are under "Optional" and "Later".
 
 Agreed on 09/11/2026 (this chat): **hero counters stay for now** (may be revisited later); **site text reviewed and approved by Gustavo** (the deferred content review is done); **`gustavorodrigues.vercel.app` is the final domain** (no custom domain).
 
@@ -156,7 +157,7 @@ Ask Gustavo one item at a time; sharing is his call (ADR-025).
 ## Later
 
 - **Mid-March 2027, official rename Aoop to NTT DATA (told to Gustavo, 25/11/2026; Notion task):** confirm date and exact name, then change `company` in `experience.ts`, the "Now" line and the docs.
-- ~~**01/12/2026, Aoop start date (ADR-047):**~~ done on 02/12/2026 (first day), Part 48, ADR-054: `upcoming` removed and the "Now" line rewritten. Still open: the new resume export without "Starting" (Gustavo), and the review of the Aoop highlights once he has done real work there.
+- ~~**01/12/2026, Aoop start date (ADR-047):**~~ done on 02/12/2026 (first day), Part 48, ADR-054: `upcoming` removed and the "Now" line rewritten. Resume export without "Starting": done in Part 49. Still open: the review of the Aoop highlights once he has done real work there.
 
 - After the clients' theses are approved by their university (expected end of Nov/2026): ask Gustavo whether he wants a line about it on the Autoria card, with his confirmation and no identifying detail.
 - Support Agent v2 beyond the short version (AGENT-V2-05 prompt-injection defence, AGENT-V2-06 masking before the API call, demo): when one is merged in its repository, update the card limitations and the "Now" line here (Notion `AGENT-V2`, task AGENT-V2-09).
