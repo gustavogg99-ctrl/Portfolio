@@ -2,6 +2,10 @@
 
 What changed in each part of the build. Newest first.
 
+## Handoff after Part 50 (docs only) · 2026-12-02
+
+ROADMAP only: "Next" now starts with the re-evaluation of Gustavo Setubal's updated portfolio (Notion PORTFOLIO-45, "no change" is a valid outcome), then PORTFOLIO-44 (Next.js build check). Part 50's PR number filled in (#65), Notion code list corrected (next free code PORTFOLIO-46), new-chat prompt updated. Site unchanged.
+
 ## Part 50 — Title and meta description leave "AI Builder" · 2026-12-02
 
 ADR-055. Notion task LINKEDIN-24 (same wording on LinkedIn and in the profile README, separate work).
