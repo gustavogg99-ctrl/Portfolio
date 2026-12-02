@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { content } from "@/content";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { l } from "@/lib/localize";
@@ -48,6 +48,9 @@ export default async function ProjectPage(props: PageProps<"/[lang]/projects/[sl
   const locale = await getLocale();
   const dict = await getDictionary();
   const page = project.page!;
+  // Next case study, in content order and wrapping around; none when only one case exists.
+  const cases = withPage();
+  const next = cases.length > 1 ? cases[(cases.findIndex((p) => p.slug === project.slug) + 1) % cases.length] : undefined;
   const snippets = page.snippetIds
     .map((id) => content.snippets.find((s) => s.id === id))
     .filter((s) => s !== undefined);
@@ -165,6 +168,20 @@ export default async function ProjectPage(props: PageProps<"/[lang]/projects/[sl
           </ul>
           {project.builtWith && <p className="text-sm text-muted">{l(project.builtWith, locale)}</p>}
         </section>
+
+        {next && (
+          <nav aria-label={dict.labels.nextCase} className="flex flex-col gap-2 border-t border-border pt-8">
+            <span className="text-sm text-muted">{dict.labels.nextCase}</span>
+            <Link
+              href={`/${locale}/projects/${next.slug}`}
+              className="flex w-fit items-center gap-2 text-xl font-semibold hover:underline hover:underline-offset-4"
+            >
+              {next.name}
+              <ArrowRight className="size-5" aria-hidden />
+            </Link>
+            <p className="max-w-2xl text-sm text-muted">{l(next.summary, locale)}</p>
+          </nav>
+        )}
       </article>
     </SiteShell>
   );

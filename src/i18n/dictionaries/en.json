@@ -88,6 +88,7 @@
     "languages": "Languages",
     "readCase": "Read the case study",
     "backToProjects": "All projects",
+    "nextCase": "Next case study",
     "problem": "Problem",
     "built": "What I built",
     "architecture": "Architecture",
@@ -134,7 +135,8 @@
   },
   "footer": {
     "madeBy": "Built by Gustavo Rodrigues with Next.js and the help of Claude.",
-    "source": "Source code"
+    "source": "Source code",
+    "trademarks": "Tool logos belong to their owners and only name the tools I use."
   },
   "status": {
     "live": "Live",
