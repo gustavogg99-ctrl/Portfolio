@@ -7,8 +7,8 @@ import type { Profile } from "./schema";
 export const profile = {
   name: "Gustavo Rodrigues",
   title: {
-    en: "AI Builder · AI Governance",
-    pt: "AI Builder · Governança de IA",
+    en: "ServiceNow · Applied AI · AI Governance",
+    pt: "ServiceNow · IA aplicada · Governança de IA",
   },
   // The fact that sets him apart, not a fourth version of the hero sentence (Part 10).
   tagline: {

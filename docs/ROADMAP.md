@@ -4,7 +4,7 @@ What's done, what's next, and what is waiting on Gustavo. **Read this first when
 
 Update this file in the same PR whenever an item changes status.
 
-_Last updated: 2026-12-02 (Part 49: resume PDFs with "Dec 2026 – Present", no pending resume swap). Earlier, 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Nothing is pending until 01/12/2026 (Aoop start date, see Later). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
+_Last updated: 2026-12-02 (Part 50: title leaves "AI Builder", ADR-055). Earlier, 2026-12-02 (Part 49: resume PDFs with "Dec 2026 – Present", no pending resume swap). Earlier, 2026-12-02 (Part 48: Aoop role current, "Starting" label dropped, ADR-054). Earlier, 2026-11-26 (Part 47: resume PDFs without SQL and with "prototype" for the Support Agent). Earlier, 2026-11-26 (Part 46: SQL out of skills, blog English link fixed). Earlier, 2026-11-25 (Part 45: resume PDFs with the approved MerkurIA line. Earlier, Part 44: MerkurIA reduced to the approved line, ADR-052; Part 43: resume PDFs with the exact title). Nothing is pending until 01/12/2026 (Aoop start date, see Later). Gustavo's source file now has the exact Aoop title and the MerkurIA line, so later exports keep them._
 
 ## How we work
 
@@ -99,7 +99,8 @@ Count the parts finished in the current chat. When the **3rd** one is merged (or
 | 46 | SQL out of the skills list; blog English link `/category/en/` (ADR-053, Notion `PORTFOLIO-43`) | #61 |
 | 47 | Resume PDFs (EN/PT) from Gustavo's 26/11/2026 export: no SQL, Support Agent labelled prototype | #62 |
 | 48 | Aoop role current (first day 02/12/2026): `upcoming` removed, "Now" line says he works there (ADR-054, Notion `PORTFOLIO-38`) | #63 |
-| 49 | Resume PDFs (EN/PT) from Gustavo's 02/12/2026 export: Aoop period "Dec 2026 – Present" (file swap, ADR-032) | (this PR) |
+| 49 | Resume PDFs (EN/PT) from Gustavo's 02/12/2026 export: Aoop period "Dec 2026 – Present" (file swap, ADR-032) | #64 |
+| 50 | Hero title and meta description leave "AI Builder" and follow the resume header (ADR-055, Notion `LINKEDIN-24`) | (this PR) |
 
 ## Next (in order)
 
