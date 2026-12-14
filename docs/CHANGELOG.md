@@ -2,6 +2,18 @@
 
 What changed in each part of the build. Newest first.
 
+## Part 54 — No AI work claimed at Aoop · 2026-12-14
+
+ADR-059.
+
+**Changed**
+- `src/content/experience.ts`: the "Planned: AI work on ServiceNow (Now Assist and agents)" highlight is removed (EN and PT).
+- `src/i18n/dictionaries/en.json` and `pt.json`: meta description no longer says he is working on AI as a ServiceNow consultant; the AI part now refers to the projects he builds.
+- `public/resume/Gustavo_Rodrigues_Resume.pdf` and `Gustavo_Rodrigues_Curriculo.pdf`: the clause about planned AI work is removed from the Aoop bullet; edited in place, nothing else changed (text diffed line by line, one A4 page, no phone number).
+- SOURCES, ADR-059.
+
+**Why.** Gustavo reported on 14/12/2026 that there has been no AI work at Aoop in his first weeks and asked to keep every public text true.
+
 ## Part 53 — Autoria em Forma: theses approved, one anonymous line · 2026-12-02
 
 ADR-058. Notion task PORTFOLIO-46.

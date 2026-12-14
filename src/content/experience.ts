@@ -10,7 +10,7 @@ import type { Experience } from "./schema";
  * - Freelance: same entry as the resume (Gustavo, 09/11/2026); no client is named.
  * - Aoop (an NTT DATA company): hired on 16/11/2026, first day 02/12/2026 (Gustavo; ADR-047, ADR-054).
  *   Contract title "ServiceNow Technical Consultant - JR" (Gustavo, 25/11/2026; ADR-051), same in EN and PT.
- *   First day only: nothing done there is claimed yet, and AI work is described as planned, not as a track.
+ *   Nothing done there is claimed, and no AI work is claimed or announced: the role is ServiceNow (ADR-059).
  */
 export const experience = [
   {
@@ -31,10 +31,6 @@ export const experience = [
       {
         en: "Hired after the Shark in ServiceNow bootcamp, where I built the scoped app \u201cMentorship Program\u201d (tables extending Task, an approval flow, a Record Producer).",
         pt: "Contratado após o bootcamp Shark in ServiceNow, em que construí a app escopada \u201cMentorship Program\u201d (tabelas estendendo Task, um flow de aprovação, um Record Producer).",
-      },
-      {
-        en: "Planned: AI work on ServiceNow (Now Assist and agents). Full-time, remote.",
-        pt: "Previsto: trabalho com IA no ServiceNow (Now Assist e agentes). Tempo integral, remoto.",
       },
     ],
     visible: true,

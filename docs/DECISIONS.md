@@ -819,3 +819,15 @@ The same PDFs also carry tools Gustavo confirmed on 09/11/2026 (Microsoft Copilo
 
 **Consequences.** Self-reported fact, kept anonymous and caveated. If a client or university objects, remove the field: nothing else depends on it.
 
+## ADR-059 — No AI work claimed or announced at Aoop
+
+**Date:** 2026-12-14
+
+**Context.** ADR-051 and ADR-054 kept one highlight on the Aoop role saying AI work (Now Assist and agents) was planned. On 14/12/2026, two to three weeks into the job, Gustavo reported that no AI work has happened at Aoop and asked that the site, the resumes and the profiles stop saying he works with AI there, to avoid any false or misleading statement. The meta description also said he is "working on applied AI and AI governance" as a ServiceNow consultant, which reads as a present-tense claim about the job.
+
+**Decision.** The "Planned: AI work" highlight is removed from the Aoop entry (EN and PT); the entry keeps only the bootcamp line. The resume PDFs lose the same clause ("; AI work (Now Assist, agents) is planned" / "; trabalho com IA (Now Assist, agentes) previsto"), edited in place as in ADR-051 (same fonts, layout, one A4 page, no phone number). The meta description now says he is a ServiceNow technical consultant who builds applied AI and AI governance projects, which keeps the AI part attached to the projects, not to the employer. The hero title "ServiceNow · Applied AI · AI Governance" stays: it names his positioning and the projects (ADR-055), not a duty at Aoop. AI at Aoop returns to the site only when real work exists and is named in SOURCES.md.
+
+**Alternatives considered.** Keeping the line as an intention (rejected by default: a "planned" line the employer has not scheduled is still an announcement; Gustavo said it was at most optional); dropping "Applied AI" from the hero (not done: it is backed by the projects and the resume header).
+
+**Consequences.** The Aoop entry is shorter. Nothing else on the site depends on the removed line.
+
