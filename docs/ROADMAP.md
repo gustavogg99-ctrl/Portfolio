@@ -93,7 +93,7 @@ Count the parts finished in the current chat. When the **3rd** one is merged (or
 | 40 | Tool logos next to the skills that are tools, original colors on a light tile; 17 files in `public/icons/` with credits (ADR-050, Notion `PORTFOLIO-39`) | #55 |
 | 41 | Resume PDFs (EN/PT) from Gustavo's 25/11/2026 export: Support Agent line says "rules alone: 14/30" and 149 tests; Aoop still "Starting Dec 2026" | #56 |
 | 42 | Aoop role with the exact contract title "ServiceNow Technical Consultant - JR" in Experience and "Now"; "AI track" removed (ADR-051) | #57 |
-| 43 | Resume PDFs (EN/PT) with the exact contract title and the AI work as planned (no phone number) | #58 |
+| 43 | Resume PDFs (EN/PT) with the exact contract title (the "AI work planned" clause was removed in Part 54, ADR-059; no phone number) | #58 |
 | 44 | MerkurIA reduced to the one line approved in the "Rumo à Microsoft" plan; three unprovable claims removed (ADR-052, Notion `MSFT-01`) | #59 |
 | 45 | Resume PDFs (EN/PT) from Gustavo's 25/11/2026 export with the approved MerkurIA line; Aoop title now in his source file (Notion `PORTFOLIO-42`) | #60 |
 | 46 | SQL out of the skills list; blog English link `/category/en/` (ADR-053, Notion `PORTFOLIO-43`) | #61 |
